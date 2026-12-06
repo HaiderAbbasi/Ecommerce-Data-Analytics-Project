@@ -1,0 +1,16 @@
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Tableau temporary files
+*.twb~
+*.hyper
+
+# Power BI temporary files
+.cache/
